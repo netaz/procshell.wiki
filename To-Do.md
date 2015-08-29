@@ -1,0 +1,10 @@
+* separate to library (core classes) and apps (example shells)
+* add a sample advanced shell (class)
+* build and test on Linux (cmake)
+* add more editing commands (ctrl-a, erase entire line, etc)
+* implement redirect:
+    cmd > file
+* implement shell 'set' and 'get'
+    set history=10
+* implement 'alias'
+    alias ll 'ls -la'

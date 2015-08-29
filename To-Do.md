@@ -3,8 +3,8 @@
 * build and test on Linux (cmake)
 * add more editing commands (ctrl-a, erase entire line, etc)
 * implement redirect:<br>
-    cmd > file
-* implement shell 'set' and 'get'
-    set history=10
-* implement 'alias'
-    alias ll 'ls -la'
+    `cmd > file`
+* implement shell 'set' and 'get'<br>
+    `set history=10`
+* implement 'alias'<br>
+    `alias ll 'ls -la'`

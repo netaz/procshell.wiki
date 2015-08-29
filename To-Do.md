@@ -2,7 +2,7 @@
 * add a sample advanced shell (class)
 * build and test on Linux (cmake)
 * add more editing commands (ctrl-a, erase entire line, etc)
-* implement redirect:
+* implement redirect:<br>
     cmd > file
 * implement shell 'set' and 'get'
     set history=10

@@ -4,7 +4,9 @@
 * add more editing commands (ctrl-a, erase entire line, etc)
 * implement redirect:<br>
     `cmd > file`
-* implement shell 'set' and 'get'<br>
-    `set history=10`
+* shell built-in variables
+`set [no variables]`
+`set prompt`
+`set history=10`
 * implement 'alias'<br>
     `alias ll 'ls -la'`

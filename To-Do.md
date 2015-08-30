@@ -16,4 +16,4 @@
 * environment variables
 * variable substitution
 `echo $PATH`<br>
-*  
+* auto-complete using word distances (a la: "did you mean..")  

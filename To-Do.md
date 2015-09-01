@@ -14,6 +14,9 @@
 * implement 'alias'<br>
     `alias ll 'ls -la'`
 * environment variables
-* variable substitution
-`echo $PATH`<br>
-* auto-complete using word distances (a la: "did you mean..")  
+* variable substitution <br>
+   `echo $PATH`<br>
+* auto-complete using word distances (a la: "did you mean..")
+* U-Boot like "light weight scripts".  E.g <br>
+    set sfboot 'sf probe 2; sf read 0x2000000 0x300 0x100000; bootm 0x2000000' <br>
+    run sfboot

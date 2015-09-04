@@ -15,7 +15,9 @@
 * environment variables
 * variable substitution <br>
    `echo $PATH`<br>
-* auto-complete using word distances (a la: "did you mean..")
+* Does it make sense to try other algos for auto-completion besides Levenshtein distance?
+* Auto complete command parameters as well
+* Show multiple auto-complete options when available
 * U-Boot like "light weight scripts".  E.g <br>
     set sfboot 'sf probe 2; sf read 0x2000000 0x300 0x100000; bootm 0x2000000' <br>
     run sfboot

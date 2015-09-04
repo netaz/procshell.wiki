@@ -11,8 +11,7 @@
 `set prompt`<br>
 `set history=10`<br>
 * shell built-in commands.  A command executed directly by the shell is called a builtin command. Most commands are not built into the shell, but rather exist as extension commands.
-* implement 'alias'<br>
-    `alias ll 'ls -la'`
+* Add aliased command names to the list of commands searched when performing auto-completion
 * environment variables
 * variable substitution <br>
    `echo $PATH`<br>
